@@ -1,0 +1,31 @@
+name: MCPvP
+version: '${project.version}'
+main: com.mcpvp.plugin.MCPvPPlugin
+api-version: '1.21'
+prefix: MCPvP
+authors: [MCPvP]
+description: Crystal PvP Duels Plugin
+
+commands:
+  mcpvp:
+    description: Main MCPvP command
+    usage: /mcpvp <setlobbyspawn|setarenaspawn|reload>
+    permission: mcpvp.admin
+  stats:
+    description: View your stats
+    usage: /stats [player]
+  leaderboard:
+    description: View top players
+    usage: /leaderboard
+    aliases: [lb, top]
+  spectate:
+    description: Spectate a duel
+    usage: /spectate <player>
+
+permissions:
+  mcpvp.admin:
+    description: Admin permissions
+    default: op
+  mcpvp.play:
+    description: Play the game
+    default: true

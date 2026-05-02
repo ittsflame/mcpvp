@@ -1,0 +1,59 @@
+# MCPvP Configuration
+
+lobby:
+  world: "world"
+  spawn:
+    x: 0.5
+    y: 64.0
+    z: 0.5
+    yaw: 0.0
+    pitch: 0.0
+
+arena:
+  world: "mcpvp_arena"
+  spawn1:
+    x: 10.5
+    y: 70.0
+    z: 0.5
+    yaw: 270.0
+    pitch: 0.0
+  spawn2:
+    x: -9.5
+    y: 70.0
+    z: 0.5
+    yaw: 90.0
+    pitch: 0.0
+
+# Rise animation settings
+rise-animation:
+  platform-material: OBSIDIAN
+  rise-speed: 3        # blocks per animation tick
+  rise-ticks: 2        # ticks between each rise step
+  platform-radius: 2   # radius of platform that breaks open
+
+# Crystal pop particle burst on teleport
+crystal-animation:
+  particle-count: 80
+  duration-ticks: 30
+
+# Scoreboard
+scoreboard:
+  title: "§6§lMCPvP"
+  update-ticks: 20
+
+# Queue settings
+queue:
+  min-players: 2
+
+# Messages
+messages:
+  prefix: "§8[§6MCPvP§8] §r"
+  waiting: "§eWaiting on a §6✦ Late Game§e duel. §7(%ss)"
+  duel-found: "§a§lDuel Found!"
+  duel-found-subtitle: "§eLate Game §7- Crystal PvP"
+  match-start: "§aMatch starting! §7Fight!"
+  win: "§6§lYOU WIN! §eGreat fight!"
+  lose: "§c§lYOU LOSE! §7Better luck next time."
+  kill-streak-3: "§e%player% §7is on a §63 kill streak! §7🔥"
+  kill-streak-5: "§6%player% §7is on a §c5 kill streak! §7🔥🔥"
+  kill-streak-10: "§c%player% §7is on a §410 kill streak! §7💀"
